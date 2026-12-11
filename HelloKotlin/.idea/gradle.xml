@@ -8,13 +8,11 @@
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$" />
-            <option value="$PROJECT_DIR$/business-card" />
-            <option value="$PROJECT_DIR$/compose-article" />
-            <option value="$PROJECT_DIR$/compose-quadrant" />
-            <option value="$PROJECT_DIR$/greeting-card" />
-            <option value="$PROJECT_DIR$/happy-birthday" />
-            <option value="$PROJECT_DIR$/kotlin-basics" />
-            <option value="$PROJECT_DIR$/task-manager" />
+            <option value="$PROJECT_DIR$/app" />
+            <option value="$PROJECT_DIR$/courses" />
+            <option value="$PROJECT_DIR$/guitar30days" />
+            <option value="$PROJECT_DIR$/superheroes" />
+            <option value="$PROJECT_DIR$/woof" />
           </set>
         </option>
       </GradleProjectSettings>
